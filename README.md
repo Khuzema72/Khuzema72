@@ -103,4 +103,4 @@ JavaScript quiz projects built to practice interactive UI, question flow, and sc
 
 - LinkedIn: [Khuzema Hussain](https://www.linkedin.com/in/khuzema-hussain-977b342a8/)
 - Portfolio: Coming soon
-- Email: Add your professional email
+- Email: Khuzemahussain09@gmail.com
